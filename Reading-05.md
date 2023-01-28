@@ -16,7 +16,7 @@
 
 - Relative paths are dependent on your current working directory.  They will only make sense to the computer *relative* to the where you are in the directory structure.  Conversely, an absolute path will have the same effect no matter where you are working in the directory structure.  Both the ~ and / are shortcuts that work as absolute paths.  The '~' tells the machine to *start from the home directory*.  The '/' tells the machine the user wants to switch back to the *root directory*.
 >  **Explain what Linux is, using anything except English**
-![Ubuntu!](https://en.wikipedia.org/wiki/Tux_(mascot))
+![Ubuntu!](https://upload.wikimedia.org/wikipedia/commons/2/2b/Tux-simple.svg)
 
 ### *Things I want to know more about*
 - I'd like to keep practicing working from the prompt.
