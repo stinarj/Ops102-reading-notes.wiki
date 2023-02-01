@@ -6,7 +6,7 @@ SSH is a way to securely login to to one computer from another remotely.  It has
  **What are the typical uses of the SSH protocol?**<br>
 Typically used for organizational networks the protocol allows secure access for end users and automatic processes.  THis includes file transfers, remote commands and the overall management of network infrastructure and system elements.<br> 
 
-**How does the SSH protocol work**<br> 
+**How does the SSH protocol work?**<br> 
 This protocol follows the client-server model.  A connection starts with the SSH client connecting to the SSH server.  The process is driven by the SSH client and uses public key cryptography to verify the servers identity.  Once the setup is complete the SSH protocol relies on symmetric encryption and hashtagging algorithms to create privacy and ensure data integrity between the two.<br>
 
 **How is the data kept safe when transmitted between the SSH client and server?**<br>
