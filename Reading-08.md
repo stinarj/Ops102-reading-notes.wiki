@@ -11,3 +11,9 @@ A third party tool is required to create an ISO file.  There are several freewar
 
 **How do you mount an ISO file?**<br>
 Mounting an ISO file allows you to use the data in the file without the physical disk.  A *disc emulator* will allow you to mount the ISO file by opening it.  Windows 10 and 11 also have ISO mounting capabilities built into the OS.  Simply right click and pick *Mount*! <br> 
+
+### *Things I want to know more about*
+- The bootable antivirus programs like bitdefender and rescue-cd.
+### Sources
+ 1. [What is an ISO File](https://www.lifewire.com/iso-file-2625923)
+ 2. [How to Create an ISO Image File From a DVD, BD, or CD](https://www.lifewire.com/how-to-create-an-iso-image-file-from-a-dvd-bd-or-cd-2625180)
